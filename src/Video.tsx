@@ -184,7 +184,7 @@ const SHOTS: { t0: number; t1: number; el: React.ReactNode }[] = [
       <Cert p={[-0.3,0.95,-0.66]} rot={[-0.2,0.08,0]} />
     </Scene3D>
   )},
-];];
+];
 
 const Caption: React.FC = () => {
   const f = useCurrentFrame();
